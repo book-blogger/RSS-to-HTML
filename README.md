@@ -13,3 +13,5 @@ credit to [bloople.net](https://rss.bloople.net/) for the idea as I wanted somet
 * place the html anywhere you want as it does not require a parent container
 * style the css however you want, can be put into a main css file along side other code as it will style the feeds independently!
 * have fun!
+
+[meow](https://github.com/mr-miso)
